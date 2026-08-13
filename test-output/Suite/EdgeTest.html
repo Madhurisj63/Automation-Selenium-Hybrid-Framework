@@ -55,11 +55,11 @@ function toggleAllBoxes() {
 <body>
 <h2 align='center'>EdgeTest</h2><table border='1' align="center">
 <tr>
-<td>Tests passed/Failed/Skipped:</td><td>1/1/0</td>
+<td>Tests passed/Failed/Skipped:</td><td>6/0/0</td>
 </tr><tr>
-<td>Started on:</td><td>Wed Aug 12 11:15:46 IST 2026</td>
+<td>Started on:</td><td>Wed Aug 12 22:20:34 IST 2026</td>
 </tr>
-<tr><td>Total time:</td><td>9 seconds (9707 ms)</td>
+<tr><td>Total time:</td><td>36 seconds (36251 ms)</td>
 </tr><tr>
 <td>Included groups:</td><td></td>
 </tr><tr>
@@ -67,53 +67,6 @@ function toggleAllBoxes() {
 </tr>
 </table><p/>
 <small><i>(Hover the method name to see the test class name)</i></small><p/>
-<table width='100%' border='1' class='invocation-failed'>
-<tr><td colspan='4' align='center'><b>FAILED TESTS</b></td></tr>
-<tr><td><b>Test method</b></td>
-<td><b>Attribute(s)</b></td>
-<td width="30%"><b>Exception</b></td>
-<td width="10%"><b>Time (seconds)</b></td>
-<td><b>Instance</b></td>
-</tr>
-<tr>
-<td title='com.demowebshop_test_register.RegisterTest.registerMultipleUsers()'><b>registerMultipleUsers</b><br>Test class: com.demowebshop_test_register.RegisterTest</td>
-<td><div><pre>org.testng.internal.reflect.MethodMatcherException: 
-[public void com.demowebshop_test_register.RegisterTest.registerMultipleUsers(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)] has no parameters defined but was found to be using a data provider (either explicitly specified or inherited from class level annotation).
-Data provider mismatch
-Method: registerMultipleUsers([java.lang.String arg0, java.lang.String arg1, java.lang.String arg2, java.lang.String arg3, java.lang.String arg4])
-Arguments: [(java.lang.String) Richi,(java.lang.String) Rich,(java.lang.String) Male,(java.lang.String) @gmail.com,(java.lang.String) Rich@12345,(java.lang.String) ]
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
-	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
-	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
-	at java.base/java.lang.Thread.run(Thread.java:1583)
-... Removed 12 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace792006050", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace792006050'><pre>org.testng.internal.reflect.MethodMatcherException: 
-[public void com.demowebshop_test_register.RegisterTest.registerMultipleUsers(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)] has no parameters defined but was found to be using a data provider (either explicitly specified or inherited from class level annotation).
-Data provider mismatch
-Method: registerMultipleUsers([java.lang.String arg0, java.lang.String arg1, java.lang.String arg2, java.lang.String arg3, java.lang.String arg4])
-Arguments: [(java.lang.String) Richi,(java.lang.String) Rich,(java.lang.String) Male,(java.lang.String) @gmail.com,(java.lang.String) Rich@12345,(java.lang.String) ]
-	at org.testng.internal.reflect.DataProviderMethodMatcher.getConformingArguments(DataProviderMethodMatcher.java:46)
-	at org.testng.internal.Parameters.injectParameters(Parameters.java:915)
-	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
-	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
-	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
-	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-	at org.testng.TestRunner.privateRun(TestRunner.java:741)
-	at org.testng.TestRunner.run(TestRunner.java:616)
-	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
-	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
-	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
-	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
-	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
-	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
-	at java.base/java.lang.Thread.run(Thread.java:1583)
-</pre></div></td>
-<td>1</td>
-<td>com.demowebshop_test_register.RegisterTest@158a8276</td></tr>
-</table><p>
 <table width='100%' border='1' class='invocation-passed'>
 <tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
 <tr><td><b>Test method</b></td>
@@ -123,11 +76,71 @@ Arguments: [(java.lang.String) Richi,(java.lang.String) Rich,(java.lang.String) 
 <td><b>Instance</b></td>
 </tr>
 <tr>
-<td title='com.demowebshop_test_register.RegisterTest.registerValiduser()'><b>registerValiduser</b><br>Test class: com.demowebshop_test_register.RegisterTest<br/>
-<a href="#Output-647294348" onClick='toggleBox("Output-647294348", this, "Show output", "Hide output");'>Show output</a>
+<td title='com.demowebshop_test_register.RegisterTest.registerMultipleUsers()'><b>registerMultipleUsers</b><br>Test class: com.demowebshop_test_register.RegisterTest<br>Parameters: Hanna, Montena, Female, @gmail.com, Hanna@567<br/>
+<a href="#Output-1118889426" onClick='toggleBox("Output-1118889426", this, "Show output", "Hide output");'>Show output</a>
 
-<a href="#Output-647294348" onClick="toggleAllBoxes();">Show all outputs</a>
-<div class='log' id="Output-647294348">
+<a href="#Output-1118889426" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1118889426">
+Test Case pass<br/>
+</div>
+</td>
+<td></td>
+<td>2</td>
+<td>com.demowebshop_test_register.RegisterTest@158a8276</td></tr>
+<tr>
+<td title='com.demowebshop_test_register.RegisterTest.registerValiduser()'><b>registerValiduser</b><br>Test class: com.demowebshop_test_register.RegisterTest<br/>
+<a href="#Output-1734679409" onClick='toggleBox("Output-1734679409", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1734679409" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1734679409">
+Test Case pass<br/>
+</div>
+</td>
+<td></td>
+<td>2</td>
+<td>com.demowebshop_test_register.RegisterTest@158a8276</td></tr>
+<tr>
+<td title='com.demowebshop_test_register.RegisterTest.registerMultipleUsers()'><b>registerMultipleUsers</b><br>Test class: com.demowebshop_test_register.RegisterTest<br>Parameters: Richi, Rich, Male, @gmail.com, Rich@12345<br/>
+<a href="#Output-1209855866" onClick='toggleBox("Output-1209855866", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1209855866" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1209855866">
+Test Case pass<br/>
+</div>
+</td>
+<td></td>
+<td>2</td>
+<td>com.demowebshop_test_register.RegisterTest@158a8276</td></tr>
+<tr>
+<td title='com.demowebshop_test_register.RegisterTest.registerMultipleUsers()'><b>registerMultipleUsers</b><br>Test class: com.demowebshop_test_register.RegisterTest<br>Parameters: Donald, Duck, Male, @gmail.com, Donald@123<br/>
+<a href="#Output-653377771" onClick='toggleBox("Output-653377771", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-653377771" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-653377771">
+Test Case pass<br/>
+</div>
+</td>
+<td></td>
+<td>2</td>
+<td>com.demowebshop_test_register.RegisterTest@158a8276</td></tr>
+<tr>
+<td title='com.demowebshop_test_register.RegisterTest.registerMultipleUsers()'><b>registerMultipleUsers</b><br>Test class: com.demowebshop_test_register.RegisterTest<br>Parameters: Ben, Ten, Male, @gmail.com, Ben@456<br/>
+<a href="#Output-727998766" onClick='toggleBox("Output-727998766", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-727998766" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-727998766">
+Test Case pass<br/>
+</div>
+</td>
+<td></td>
+<td>2</td>
+<td>com.demowebshop_test_register.RegisterTest@158a8276</td></tr>
+<tr>
+<td title='com.demowebshop_test_register.RegisterTest.registerMultipleUsers()'><b>registerMultipleUsers</b><br>Test class: com.demowebshop_test_register.RegisterTest<br>Parameters: Minni, Mouse, Female, @gmail.com, Minni@125<br/>
+<a href="#Output-2108503569" onClick='toggleBox("Output-2108503569", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-2108503569" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-2108503569">
 Test Case pass<br/>
 </div>
 </td>
